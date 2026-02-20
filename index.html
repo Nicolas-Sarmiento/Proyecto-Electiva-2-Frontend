@@ -31,6 +31,85 @@
                         <input type="text" class="form-control" id="lastName" name="last_name" placeholder="Ingrese apellidos" required>
                     </div>
 
+                    <div class="col-md-4">
+                        <label for="dateOfBirth" class="form-label">Fecha de Nacimiento</label>
+                        <input type="date" class="form-control" id="dateOfBirth" name="date_of_birth" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="gender" class="form-label">Género</label>
+                        <select class="form-select" id="gender" name="gender" required>
+                            <option value="" selected disabled>Seleccione una opción</option>
+                            <option value="Masculino">Masculino</option>
+                            <option value="Femenino">Femenino</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-4 d-none" id="genderOtherContainer">
+                        <label for="genderOther" class="form-label">Especifique género</label>
+                        <input type="text" class="form-control" id="genderOther" name="gender_other" placeholder="Ingrese género">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="room" class="form-label">Habitación</label>
+                        <input type="text" class="form-control" id="room" name="room" placeholder="Ej: 101" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="bloodType" class="form-label">Tipo de Sangre</label>
+                        <input type="text" class="form-control" id="bloodType" name="blood_type" placeholder="Ej: O+" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="allergyInput" class="form-label">Alergias</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="allergyInput" placeholder="Ej: Penicilina">
+                            <button class="btn btn-outline-secondary" type="button" id="addAllergyBtn">Agregar</button>
+                        </div>
+                        <ul class="list-group mt-2" id="allergiesList"></ul>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="conditionInput" class="form-label">Condiciones Médicas</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="conditionInput" placeholder="Ej: Hipertensión">
+                            <button class="btn btn-outline-secondary" type="button" id="addConditionBtn">Agregar</button>
+                        </div>
+                        <ul class="list-group mt-2" id="conditionsList"></ul>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="deviceId" class="form-label">ID del Dispositivo</label>
+                        <input type="text" class="form-control" id="deviceId" name="device_id" placeholder="Ej: ESP32-001" required>
+                    </div>
+
+                    <div class="col-md-4 d-flex align-items-end">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="alertState" name="alert_state">
+                            <label class="form-check-label" for="alertState">Estado de Alerta</label>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <h6 class="mb-1">Contacto de emergencia</h6>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="emergencyName" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="emergencyName" name="emergency_name" placeholder="Nombre del contacto" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="emergencyRelation" class="form-label">Parentesco</label>
+                        <input type="text" class="form-control" id="emergencyRelation" name="emergency_relation" placeholder="Ej: Hija" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="emergencyPhone" class="form-label">Teléfono</label>
+                        <input type="text" class="form-control" id="emergencyPhone" name="emergency_phone" placeholder="Ej: +57 300 123 4567" required>
+                    </div>
+
                     <div class="col-12">
                         <button type="submit" id="saveBtn" class="btn btn-primary">Guardar</button>
                         <button type="button" id="cancelBtn" class="btn btn-secondary ms-2 d-none">Cancelar</button>
@@ -50,6 +129,15 @@
                                 <th>Documento</th>
                                 <th>Nombres</th>
                                 <th>Apellidos</th>
+                                <th>Fecha Nacimiento</th>
+                                <th>Género</th>
+                                <th>Habitación</th>
+                                <th>Tipo Sangre</th>
+                                <th>Alergias</th>
+                                <th>Condiciones</th>
+                                <th>Dispositivo</th>
+                                <th>Alerta</th>
+                                <th>Contacto Emergencia</th>
                                 <th>Acciones</th>
                             </tr>
                         </thead>
